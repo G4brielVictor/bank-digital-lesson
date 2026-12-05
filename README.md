@@ -8,7 +8,7 @@
 
 O **Digital Banking Core Engine** é uma simulação de backend bancário projetada para gerenciar o ciclo de vida completo de clientes, contas e transações financeiras.
 
-O projeto foi construído sem o uso de frameworks mágicos, priorizando o domínio dos fundamentos da linguagem Java, imutabilidade de fatos contábeis, tratamento robusto de exceções de domínio e uma interface interativa de console com controle de sessão.
+O projeto foi de estudos pessoais e foi descontinuada, pois estou refazendo um ainda mais completo.
 
 ---
 
@@ -107,15 +107,6 @@ src/
    ```bash
    java -cp bin application.Main
    ```
-
----
-
-## 🗺️ Próximos Passos (Roadmap de Evolução)
-
-- [ ] Refatoração para a camada **Repository** (separando persistência de regras de negócio).
-- [ ] Implementação de **AccountType** com contas Corrente, Poupança e Universitária.
-- [ ] Escrita de testes unitários automatizados com **JUnit 5**.
-- [ ] Migração para **Spring Boot** (Spring Web, Spring Data JPA, PostgreSQL e Docker).
 
 ---
 
